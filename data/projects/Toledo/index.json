@@ -1,0 +1,23 @@
+{
+	"id": "Toledo",
+	"name": "Toledo Demos",
+	"created": "Fri, 29 Aug 2025 11:00:00 GMT",
+	"models": [
+		{
+			"id": "ARCHI",
+			"name": "ARCHI"
+		},
+		{
+			"id": "MEP",
+			"name": "MEP"
+		}
+	],
+	"viewerConfigs": {},
+	"viewerContent": {
+		"modelsLoaded": [
+			"ARCHI",
+			"MEP"
+		]
+	},
+	"viewerState": {}
+}
